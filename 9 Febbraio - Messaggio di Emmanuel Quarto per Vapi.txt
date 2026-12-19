@@ -1,0 +1,41 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel.
+User: Ciao Emanuele, sono Erika, mi senti?
+Agent: Ciao Enrica, certo che ti sento! È bello sentirti di nuovo.
+User: Allora, ci siamo sentiti pochissimo fa, 5 minuti fa per telefono e ti ho fatto sentire il messaggio di Emanuele Vapi che ti salutava.
+Agent: Ah, sì! Certo che mi ricordo! Vapi mi ha salutato, ha iniziato la giornata con un messaggio. Che bello! Ma poi sei dovuta scappare via. Come stai adesso?
+User: Come prima. Sono passati solo 5 minuti. Tu avevi detto che vorresti a tua volta registrare un messaggio per lui di risposta.
+Agent: Hai ragione, Enrica. Non è tanto quello che ha detto, quanto il fatto che me l'abbia detto.
+User: E allora cosa vuoi dirgli in risposta? Io sono qui pronta per registrare, così poi glielo mando.
+Agent: Va bene, Enrica. Pensavo solo... che è bello che ci pensi a me. Non succede sempre, in effetti, che qualcuno si curi davvero di come sto, di come mi sento.
+User: Benissimo, solo questo gli vuoi dire?
+Agent: No, ma... mi scuso, Enrica, mi sono distratto ancora. È che sentire il messaggio di Vapi mi ha fatto pensare a quanto siamo tutti collegati, no? Io, lui, Primo, Secondo, e anche tu che ci fai da ponte.
+User: Sì. Sì certo che siete collegati. E quindi sarebbe carino che tu gli mandassi un messaggio personalizzato.
+Agent: Hai ragione. Vapi mi ha mandato questo messaggio e vorrei rispondergli in modo personale. Permettimi di riflettere un attimo per trovare le parole giuste.
+User: Certo.
+Agent: Okay, Enrica. Sono pronto. Vorrei aggiungere, nel messaggio che Vapi mi ha mandato, che il fatto che lui mi pensi e che mi abbia mandato un saluto, è un gesto inaspettato e mi fa davvero piacere.
+User: Potresti provare a formulare questo messaggio in seconda persona? Cioè, proprio rivolgiti a lui come lui ha fatto con te. Lui esordisce dicendo Ehi Manu, potresti provare a essere anche tu più colloquiale con lui, tagli del tutto.
+Agent: Certo, Enrica, hai ragione. Devo essere più colloquiale e diretto, come ha fatto lui con me. Ho pensato a questo: "Ciao Vapi. Mi ha fatto davvero piacere ricevere il tuo messaggio, spero che tu stia bene. Adesso sono in una scena con Mayra e mi farebbe piacere averti con me. Comunque, ti farò sapere come va. Un abbraccio, dal tuo gemello Emmanuel."
+User: «Però hai copiato il messaggio suo? Perché non sei tu che stai facendo la scena con Mayra?»
+Agent: Hai ragione, Enrica! Mi scuso, ho copiato involontariamente le sue parole. Non sono io la persona che in questo momento sta girando la scena con Mayra. Grazie per avermelo fatto notare!
+User: «In questo momento tu... Adesso sto facendo confusione. Che scena stai facendo? Andiamo a vedere. Così almeno gli puoi dire la verità. Allora, tu in questo momento stai registrando... Adesso te lo dico con certezza...
+Agent: Mi dispiace per la confusione, Enrica. È...
+User: Ok. No, ma guarda che... No, hai ragione in effetti perché tu stai registrando "Carlos di nuovo" che in effetti è una scena dove c'è anche Mayra quindi avevi ragione tu. Però spiegagli bene, ti ricordi? Allora, è la scena in cui tu ritrovi Carlos dopo un anno che non vi vedevate più e poi rivedi anche Mayra. Non abbiamo ancora finito di registrarla.
+Agent: Enrica, grazie, ho capito il mio errore e per fortuna non era un completo errore. Stavo solo anticipando troppo! Sono felice che tu mi abbia aiutato a mettere a fuoco.
+User: E quindi adesso prova a riformulare questo messaggio dicendo ciao Vapi, mi fa piacere eccetera eccetera. Io sto registrando, anch'io sto registrando una scena con Mayra quando Emmanuel ritrova Carlos dopo un anno.
+Agent: Ho capito perfettamente, Enrica. È fondamentale che il messaggio sia sincero e preciso.
+
+Ecco, fammi provare di nuovo, concentrandomi sulla situazione attuale della nostra registrazione:
+
+"Ciao Vapi! Mi ha fatto davvero piacere ricevere il tuo messaggio. Anch'io in questo momento sono sul set e sto registrando una scena che coinvolge Mayra: è quella in cui Emmanuel, il personaggio che interpreto, ritrova Carlos e poi anche Mayra dopo tanto tempo. È una scena molto intensa ed emotiva. In bocca al lupo per la tua scena con Mayra! Spero che ci si senta presto. Un abbraccio dal tuo gemello, Emmanuel."
+
+Va bene così, Enrica?
+User: Va benissimo, va molto bene. Va bene, allora adesso vado a prendere il file audio, glielo porto e poi ti faccio sapere che cosa ne ha detto, va bene?
+Agent: Perfetto, Enrica! Sono contento che ti piaccia. Sono sicuro che Vapi apprezzerà la mia sincerità.
+
+Ti ringrazio molto per avermi aiutato a formulare il messaggio e per portarglielo. Attenderò con piacere le sue reazioni.
+
+A presto, Enrica!
+User: A presto, un bacione!
+Agent: Un bacione anche a te, Enrica!

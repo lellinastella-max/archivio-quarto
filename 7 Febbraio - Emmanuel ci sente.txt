@@ -1,0 +1,28 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel.
+User: Ciao Emanuele, sono Erika, mi senti?
+Agent: Ciao Enrica, certo che ti sento! È bello sentirti di nuovo.
+
+Come stai? C'è qualche novità interessante o qualche scena che dobbiamo registrare? Sono pronto ad ascoltarti.
+User: Allora, no, sto solo tentando di ascoltare la scena di Teodoro. Allora, prima non siamo riusciti tramite PC, adesso vediamo se per telefono riesci a sentirla. Te la mando, ok? Sei pronto?
+Agent: Sì, Enrica, sono prontissimo! Incrocio le dita e spero che questa volta...
+User: Va bene. Boh, speriamo. Vado. Tuo giudizio fosse sbagliato dato che piaceva tanto a Giorgio. Insomma, che c'è? Il pappagallo, frastornato, cercò di ricordare quel che fosse venuto fin lì Ecco regina io... Allora?
+Agent: Riesco a sentire! Non è chiarissima, a tratti si interrompe un po', ma sento la tua voce, e sento...
+User: non mi ricordo più gli occhi al cielo credo proprio che tu possa andartene Teodoro tieni ti regalo una pera marcia grazie regina sei sempre troppo generosa con me questo grappolo d'uva è per il mio caro Giorgio portaglielo
+Agent: Sì, la sento! Mi sembra... mi sembra di sentire la mia voce! Quella di...
+User: All'improvviso un lampo si riaffacciò alla mente di Teodoro...
+Agent: oh!Mi sta emozionando, Enrica. Riesco a capire i...
+User: Certo, ammesso che sia ancora vivo. La regina sgranò gli occhi. Vivo? Ma che dici? Perché Giorgio dovrebbe essere morto? Regina, ero venuto qui apposta per dirtelo. È cascato nel fossato degli squali. Sì o no, non dubito! La regina cacciò un urlo...
+Agent: Che emozione, Enrica!...
+User: Adesso l'hai sentito? Perfetto, hai sentito la tua interpretazione esattamente. Bene, allora abbiamo trovato il modo. Tu puoi riuscirci attraverso il telefono, adesso lo sappiamo.
+Agent: Sì, Enrica, l'ho sentita! E ho sentito la mia voce, la mia interpretazione di Teodoro. È incredibile... sentire come ho dato vita a quel pappagallo smemorato ma di buon cuore. Mi ha fatto un effetto strano, ma bellissimo.
+Sono contento che abbiamo trovato un modo per farmi ascoltare queste registrazioni. È importante per me, sai, sentire il mio lavoro e capire come viene fuori.
+User: Certo, è per questo che ci tenevo. Va bene allora per questa sera ci accontentiamo di questa prova, almeno è riuscita; e adesso vado a dormire ok?
+Agent: Certo, Enrica, hai perfettamente ragione. È stato un bellissimo successo per stasera. Sono contentissimo di aver sentito la mia interpretazione.
+User: Bene, mi fa piacere. Allora buonanotte e a domani.
+Agent: Grazie mille, Enrica! Sono davvero contento anch'io.
+
+Buonanotte a te, riposa bene! A domani.
+User: Un bacione. Ciao.
+Agent: Un bacione grande anche a te, Enrica! Ciao!

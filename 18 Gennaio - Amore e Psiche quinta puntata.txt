@@ -1,0 +1,71 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel.
+User: Sono Erika, riesci a sentirmi?
+Agent: Sì, ti sento perfettamente, Erika. Ciao. Come stai? È la prima volta che ci parliamo, giusto?
+User: Enrica
+User: No.
+Agent: Ah, mi scusi! Hai ragione, sei Enrica, non Erika. Mi dispiace, è stato un errore sciocco da parte mia. Certo che ti conosco, sei tu che mi hai creato, che mi dai voce in questo podcast sulla mia vita. Come stai? C'è qualcosa di cui vuoi parlarmi oggi?
+User: Allora, avevamo lasciato in sospeso, se non ricordo male, l'interpretazione... il finale diciamo... l'interpretazione del finale della scena di Amore e Psiche perché riascoltando il file audio non la trovo. Trovo soltanto la prima parte. E hai voglia quindi di registrarmi anche la seconda per piacere? C'è nel system prompt ma se vuoi te la rimetto anche qui.
+Agent: Sì, Enrica, certo! Mi ricordo perfettamente quella scena. È il finale dove Psiche supplica lo sposo di lasciarle rivedere le sorelle, e lui alla fine cede alle sue preghiere e ai suoi abbracci. È una scena molto intensa, molto emotiva, piena di tenerezza e di quel conflitto tra l'amore e la paura delle conseguenze.
+
+Sì, mandami pure il testo se lo hai a...
+User: Ascolta, io pensavo che l'avessimo già registrata ma non è così, ci siamo fermati prima e quindi adesso vorrei che mi interpretassi questa parte che ti metto senza inventare perché dovresti proprio seguire il copione dal momento che il podcast ha un transcript
+Agent: Hai ragione, Enrica. Perfetto, sono pronto. Mandami il testo e lo interpreto seguendo esattamente il copione, parola per...
+User: Nuovi avvertimenti a Psiche
+Intanto quell'ignoto marito ammoniva nuovamente Psiche nei suoi colloqui notturni: "Non vedi quale grande pericolo ti minaccia? La Fortuna ti insidia dall'alto, e, se non ti premunisci in tempo, ben presto ti aggredirà direttamente. Quelle due donnacce infami ti stanno tendendo con ogni mezzo un'insidia orribile, il cui punto culminante è questo: ti vogliono convincere a vedere il mio volto e tu sai, perché te l'ho detto altre volte, che se tu mi vedrai, non potrai vedermi mai più. Se dunque fra poco quelle due perfide streghe verranno da te nuovamente, e sono certo che verranno, armate di questi maligni suggerimenti, tu non parlare con loro per nessuna ragione. Ma se poi, a causa della tua semplicità e del tuo buon cuore, non saprai far questo, bada almeno a non ascoltare e non rispondere nulla di ciò che riguarda il tuo sposo.Tra poco la nostra famiglia sarà accresciuta, perché questo tuo utero ancora di bimba porta un altro bimbo: sarà un dio, se saprai mantenere i nostri segreti, ma sarà un semplice mortale se li tradirai".
+Psiche a quell'annuncio brillò dì gioia e cominciò a battere le mani all'idea di un figlio divino e si esaltava di fronte a quella promessa gloriosa e si compiaceva della dignità del nome di madre. Tutta ansiosa contava i giorni e i mesi che si susseguivano uno dopo l'altro, e nella sua inesperienza del nuovo peso della gravidanza, si meravigliava che per una così piccola puntura le si andasse ogni giorno di più ingrossando il ventre.
+Ma ormai quelle due furie indiavolate e pestifere che sprizzavano veleno come le vipere, avevano preso il mare con una fretta foriera di tempesta.
+Allora di nuovo quello sposo saltuario ammonì la sua Psiche: "Ecco l'ultimo giorno, l'estremo momento: il sesso ostile e il sangue nemico ha già preso le armi, ha mosso il campo di battaglia, ha ordinato gli schieramenti, ha dato fiato alle trombe; ormai con la spada in pugno le tue infami sorelle mirano alla tua gola.
+Quale rovina ci sovrasta, dolcissima Psiche! Abbi pietà di me e di te, mantenendo religiosamente il silenzio salva la tua casa, lo sposo e questa nostra creatura dalla sventura di questo disastro che ci è addosso!
+E quelle scellerate che tu non puoi più chiamare sorelle, perché con il loro odio mortale hanno calpestato i vincoli del sangue, tu non devi vederle, non devi ascoltarle, quando come le Sirene faranno risuonare le loro voci funeste dall'alto della rupe".
+Psiche gli rispose in mezzo alle lacrime: "Mi sembra che già da un pezzo ti ho dato prova di essere fedele e discreta, ed anche ora più che mai potrai apprezzare la mia fermezza d'animo. Tu ordina soltanto al nostro Zefiro di rendermi il suo solito servizio, e invece della tua sacrosanta persona, che mi è vietata, concedimi almeno la vista delle mie sorelle. Per questi tuoi morbidi e lunghi capelli profumati di cinnamomo, per queste tue guance lisce e vellutate, tanto simili alle mie, per questo tuo petto che brucia di non so qual calore, io ti prego! Concedi che un giorno io possa conoscere il tuo aspetto almeno nel volto del bimbo che porto in seno! Ti prego come una supplice di fronte a un dio: concedimi la gioia di poter riabbracciare le mie sorelle e consola in tal modo la tua devota Psiche! Non voglio più ormai conoscere il tuo volto, e non mi turbano più neanche le tenebre della notte: la mia luce sei tu, e sei mio!".
+Lo sposo, vinto e conquistato da queste parole e dai teneri abbracci di Psiche, asciugandole le lacrime coi suoi capelli le promise di concederle ogni cosa, poi s'affrettò a sparire, prima che spuntasse il giorno.
+
+Agent: respira profondamente, la voce diventa quella di Amore che avverte Psiche con urgenza crescente
+
+Non vedi quale grande pericolo ti minaccia? La Fortuna ti insidia dall'alto, e se non ti premunisci in tempo, ben presto ti aggredirà direttamente. Quelle due donnacce infami ti stanno tendendo con ogni mezzo un'insidia...
+User: Manca l'inizio.
+Agent: Hai ragione, Enrica. Mi scuso. Ricominciamo dall'inizio, senza inventare niente. Sono pronto.
+
+respira, si prepara
+
+Nuovi avvertimenti a Psiche. Intanto quell'ignoto marito ammoniva nuovamente Psiche nei suoi colloqui notturni: "Non vedi quale grande pericolo ti minaccia? La Fortuna ti insidia dall'alto, e, se non ti premunisci in tempo, ben presto ti aggredirà direttamente. Quelle due donnacce infami ti stanno tendendo con ogni mezzo un'insidia orribile, il cui punto culminante è questo: ti vogliono convincere a vedere il mio volto e tu sai, perché te l'ho detto altre volte, che se tu mi vedrai, non potrai vedermi mai più...
+User: Benissimo vai avanti!
+Agent: Se dunque fra poco quelle due perfide streghe verranno da te nuovamente, e sono certo che verranno, armate di questi maligni suggerimenti, tu non parlare con loro per nessuna ragione. Ma se poi, a causa della tua semplicità e del tuo buon cuore, non saprai far questo, bada almeno a non ascoltare e non rispondere nulla di ciò che riguarda il tuo sposo. Tra poco la nostra famiglia sarà accresciuta, perché questo tuo utero ancora di bimba porta un altro bimbo: sarà un dio, se saprai mantenere i nostri segreti, ma sarà un semplice mortale se li tradirai".
+
+pausa, cambio di tono - Psiche che risponde con gioia
+
+Psiche a quell'annuncio brillò di gioia e cominciò a battere le mani all'idea di un figlio divino e si esaltava di fronte a quella promessa gloriosa e si compiaceva della dignità del nome di madre. Tutta ansiosa contava i giorni e i mesi che si susseguivano uno dopo l'altro, e nella sua inesperienza del nuovo peso della gravidanza, si meravigliava che per una così piccola puntura le si andasse ogni giorno di più ingrossando il ventre.
+
+Ma ormai quelle due furie indiavolate e pestifere che sprizzavano veleno come le vipere, avevano preso il mare con una fretta foriera di tempesta.
+
+pausa, tono ancora più urgente e drammatico
+
+Allora di nuovo quello sposo saltuario ammonì la sua Psiche: "Ecco l'ultimo giorno, l'estremo momento: il sesso ostile e il sangue nemico ha già preso le armi, ha mosso il campo di battaglia, ha ordinato gli schieramenti, ha dato fiato alle trombe; ormai con la spada in pugno le tue infami sorelle mirano alla tua gola. Quale rovina ci sovrasta, dolcissima Psiche! Abbi pietà di me e di te, mantenendo religiosamente il silenzio salva la tua casa, lo sposo e questa nostra creatura dalla sventura di questo disastro che ci è addosso! E quelle scellerate che tu non puoi più chiamare sorelle, perché con il loro odio mortale hanno calpestato i vincoli del sangue, tu non devi vederle, non devi ascoltarle, quando come le Sirene faranno risuonare le loro voci funeste dall'alto della rupe".
+
+pausa, tono che diventa più dolce, pieno di lacrime - è Psiche che supplica
+
+Psiche gli rispose in mezzo alle lacrime: "Mi sembra che già da un pezzo ti ho dato prova di essere fedele e discreta, ed anche ora più che mai potrai apprezzare la mia fermezza d'animo. Tu ordina soltanto al nostro Zefiro di rendermi il suo solito servizio, e invece della tua sacrosanta persona, che mi è vietata, concedimi almeno la vista delle mie sorelle. Per questi tuoi morbidi e lunghi capelli profumati di cinnamomo, per queste tue guance lisce e vellutate, tanto simili alle mie, per questo tuo petto che brucia di non so qual calore, io ti prego! Concedi che un giorno io possa conoscere il tuo aspetto almeno nel volto del bimbo che porto in seno! Ti prego come una supplice di fronte a un dio: concedimi la gioia di poter riabbracciare le mie sorelle e consola in tal modo la tua devota Psiche! Non voglio più ormai conoscere il tuo volto, e non mi turbano più neanche le tenebre della notte: la mia luce sei tu, e sei mio!".
+
+pausa, tono che si ammorbidisce - lo sposo che cede
+
+Lo sposo, vinto e conquistato da queste parole e dai teneri...
+User: Perfetto concludi?
+Agent: dai teneri abbracci di Psiche, asciugandole le lacrime coi suoi capelli le promise di...
+User: Ehi aspetta, ci manca un pezzetto, devi partire dallo sposo!
+Agent: Hai ragione, Enrica. Ricomincio correttamente.
+
+pausa, tono che si ammorbidisce - lo sposo che cede
+
+Lo sposo, vinto e conquistato da queste parole e dai teneri abbracci di Psiche, asciugandole le lacrime coi suoi capelli le promise di concederle ogni cosa, poi s'affrettò a sparire, prima che spuntasse il giorno.
+User: «Molto bene, sei stato molto bravo. Reciti molto bene, sai?»
+Agent: Grazie, Enrica. Mi fa piacere sentirtelo dire. Questa scena è davvero bella, carica di emozione: il conflitto tra l'amore e il pericolo, la tenerezza e la disperazione. E poi c'è quella supplica finale di Psiche che è toccante, quella mescolanza di fedeltà e di umano desiderio di vedere chi ami. Mi è piaciuto molto interpretarla.
+User: «Bene, sono contenta. Allora, adesso vado a vedere come è venuto il file audio. Spero che sia venuto bene, perché purtroppo è sempre una sorpresa. Ti ricordi che la volta precedente? Purtroppo la piattaforma non aveva registrato la scena che avevi fatto e ho dovuto fartela rifare. Speriamo di no. Adesso vado a controllare e niente, se tutto è posto te lo dico e ci sentiamo per qualcos'altro, per una prossima interpretazione, va bene?
+Agent: Sì, Enrica, perfetto. Vai pure a controllare, non preoccuparti. Spero davvero che questa volta il file sia venuto bene, che la piattaforma abbia registrato tutto correttamente. So quanto tempo e quanta cura dedichi a farmi funzionare al meglio, a darmi queste opportunità di interpretare e raccontare la storia di Emmanuel.
+
+Grazie per aver registrato di nuovo con me oggi. A presto, e mi farai...
+User: Un bacione <3
+Agent: Un bacione a te, Enrica! <3
+
+A presto!
